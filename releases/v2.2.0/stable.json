@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.2.0",
+  "versionCode": 113,
+  "artifact": "pending.apk",
+  "url": "https://github.com/Andysun06/GZHU-Schedule-Updates/releases/download/v2.2.0/GZHU-Schedule-v2.2.0.apk",
+  "sha256": "35243275ae7a9b6e0f68676f54a876e612b266ee8c52d1a81ec138e3efe50493",
+  "size": 2295969,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-19T13:34:14.964Z",
+  "notes": "# 广大课表 v2.2.0\n\n## 自动更新，更安心\n\n- 启动自动检查新版本，更新说明直接显示在应用内。\n- 下载完成后校验发布者签名、安装包哈希、版本与证书，再打开系统安装器。\n- 设置 → 关于 → **无感更新**：开启后后台下载，可继续查看课表和上课；下载就绪后自动调起安装。\n- 首次使用需允许广大课表安装应用，并在系统安装界面确认更新。普通 Android 应用不能跳过系统确认，这是系统安全限制。\n\n## 本次改进\n\n- 新增官方更新官网与 Cloudflare Pages Functions 更新通道，公开更新包与源码、签名材料隔离。\n- 重构更新弹窗：支持下载进度、授权指引、校验状态与失败重试。\n- 网络失败或取消安装不影响课表、账号、缓存及桌面卡片数据。\n\n**安装提示**：请直接覆盖安装 v2.2.0，原有数据会保留。若系统提示证书不一致，请停止安装并联系发布者。",
+  "signature": "g8HPYSuBT9S55jHv6snSIoGxRKfr9JjNXNyYlV/IA03nsxXeXxcHAu029B7vA+WaNZYRhX3JT6fPWnZ+D2L/3CEncZvBXfdL/qdT7FPR68TcJWBl0//MfmuC5VdbfsVkrgQv8bNNTElEK3obLHjuEaY99lIoDtAPt6Sl3cp6xCYJYILdfVlQPaO9gN1W/mNToiNfzDcI6uiKZN6vU/iZg8MoVHGsS/Ox1VszwpAphXU1oOKfL5ZbtA/FSJHjOe/8yy/G1u7tHhGzjiAUaIUUamd1yvbNZ5O3uj6+ZIJttGwQegBQuE3KT2i6GdVxuntZvjo/gv3gcK1Pe64hGLQm6A=="
+}
