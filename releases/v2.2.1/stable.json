@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.2.1",
+  "versionCode": 114,
+  "artifact": "pending.apk",
+  "url": "https://github.com/Andysun06/GZHU-Schedule-Updates/releases/download/v2.2.1/GZHU-Schedule-v2.2.1.apk",
+  "sha256": "6ef68994a5916ef7fd04e9883f9cdaa1352200f388a00e32ca648085031c796e",
+  "size": 2296143,
+  "certificate": "certificate sha-256 digest: 3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-19T14:07:46.374Z",
+  "notes": "# 广大课表 v2.2.1\n\n## 本次修复\n\n- 修复设置 → 关于 → 无感更新中的「前往授权」按钮：等待安装权限时直接打开系统“安装未知应用”授权页，授权返回应用后继续自动安装。\n- 自动更新官网、签名清单、后台下载、哈希与证书校验流程与 v2.2.0 保持一致。\n\n**安装提示**：请直接覆盖安装 v2.2.1，原有账号、课表、成绩与桌面卡片设置会保留。普通 Android 应用无法绕过系统安装确认，首次使用需授权安装未知应用。",
+  "signature": "O33pXTekL6RIPE5mdgciN/ik9kUQUfUgmog6dRMG7+xKxoex8mbpkl2z2J35QbldyKK2g7D+wHijDEKhVcsR+fNcRy6ogdz9jy+jEi2Uh+tTIa034vTUuaLAV6T6GMgEcdxGAogirFtLJMsynMVFvOw4UgQxXvPwhlMmG+9tNROThdPf2cvwUGLmKlZ0W66qwIWwiDUew1/16KL5OxM0aGda57ybts/yi1agTXqab2q4mPTZozktfWoa2TkqFoXRSgcwN3YWsuSvQJzL8X9eqzB7g3uDxHf7diu7iFjKjsCZqAdC8jYRRsTLPCXFFIDt2cnNUCHLZ4RkGh/90C2jBA=="
+}
