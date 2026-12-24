@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.4.1",
+  "versionCode": 118,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.4.1/GZHU-Schedule-v2.4.1.apk",
+  "sha256": "bb4915f69d98255ee43c26b70919357d444d1ab00326b256d0704977b7dbb268",
+  "size": 2321150,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-24T14:43:37.203Z",
+  "notes": "## 更新内容\n\n- **更新流程还原**：去掉自动更新开关与后台下载提示，恢复熟悉的弹窗样式。启动检测到新版本时只弹窗提醒，点击「立即更新」再下载，校验完成后由你点「立即安装」。\n- **下载提速与断点续传**：安装包改由 Cloudflare 边缘节点分发，不再直连 GitHub；支持多线程分块下载，网络中断或失败重试时保留已下载进度。\n- **黑名单迁移**：黑名单改为官网后台统一管理，客户端优先从官网拉取。",
+  "signature": "ocb7qe1zV0Mn5NMkJGfxg44STNyFX200p1wOGhKcSA5J7rVRb1/9SvMJrZ+WUI6Rl1GGg3bg//fekSLquL7yIhTlg3MQ4kk0oiavx9fuYHoUNbLBlREDO9C/BGZVyBfXdYa0s17cvdoSlCnWkuZRw+v3Y2vnE2WuqeN9LI5DlC7BnLORp4fxcLQ+HHky5Ut2tjpyw75bqmXwzSFYeZ1i0aeOTxIbSBw4ecduzAMcwhuPwOaZQyMxE3h69uiX4CzF9OySYSEu14fm1t2bY6GY6Tj9WADQ729Q5KZABntwqMJRktIT+UYuZztLzGSlPnAOeQcwGV2Fsfok3FJSSDBgIQ=="
+}
