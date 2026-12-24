@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.3.0",
+  "versionCode": 115,
+  "artifact": "pending.apk",
+  "url": "https://github.com/Andysun06/GZHU-Schedule-Updates/releases/download/v2.3.0/GZHU-Schedule-v2.3.0.apk",
+  "sha256": "50a29321b21c84117ac8ee39d4240653facbfa589c89c849b82d1b10cfd9654f",
+  "size": 2311032,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-24T09:26:21.457Z",
+  "notes": "# 广大课表 v2.3.0\n\n- 点课表顶部的饼图，查看主修学分、绩点、模块进度和修读明细。支持搜索课程及按状态筛选。\n- 学分统计以教务系统为准。未获得学分包含在读和学校安排的课程，校园跑等统一安排的课程会单独提示。\n- 学分按账号缓存，打开时按需查询。可以下次离线查看，也可手动刷新。\n- 修复启动检查与安装包校验。开启「设置 → 关于 → 后台下载更新」后，下载完成可选「立即安装」或「稍后」。\n\n旧版用户可直接覆盖安装，后续在应用内检查更新。",
+  "signature": "T0OhXE4Ypfudhx6biDoFIGgbh6bgi8/+4n1bgnuFV5xs/5Z0FSgdeq23VsPYN6LwVuy8AM+xbZ5AVrcUdm0c5gnLGGc+V/5d5B6RbZCUSCBmAig5rkx0e/A+EKsJqMg6qiAqyhyHMyt1gWCUGhM6VNbnIUacbTNA+XuFMfhw/x0OMRcUTMSq1YR4W0doWAafCgKBNOU0PTt1gdnPm+7QNyAumdiZd7yQJVsNx1h2itiD+Wdi/IGin5R7xfpRBhEpCRNJzM/JC7szTsMA6lrItWQtNAEts6bLTG4LxKTH1+R5Tg8tu+KiLPB28fTZjHpSoRB0GOzIR/8pa64KH2iMSQ=="
+}
