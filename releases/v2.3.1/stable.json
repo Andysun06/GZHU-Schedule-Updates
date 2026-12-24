@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.3.1",
+  "versionCode": 116,
+  "artifact": "pending.apk",
+  "url": "https://github.com/Andysun06/GZHU-Schedule-Updates/releases/download/v2.3.1/GZHU-Schedule-v2.3.1.apk",
+  "sha256": "5e16cdd90ce930a97108977c6c0644f7147e01c1ccf94d5cabb6baddf91d442b",
+  "size": 2311186,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-24T10:48:45.251Z",
+  "notes": "# 广大课表 v2.3.1\n\n修复部分手机上学分弹窗超出屏幕、无法关闭的问题。课程明细独立滚动，顶部关闭按钮始终可见。",
+  "signature": "q2/kuttNkqwljzNyw9x04ml/wtNxs79X3a6yEAoBH/+l+eE9gTj99/olFtd3omVioh/Q94wKIg5paovLLxvGeU6zphD+DNvOFhEFxZ6W9cdSbnzBX6V59JoSjCKmY7gDn4or9sa9wiLpsk8bMvTrfU0hdaaD+1Z0G45hqxKAYV4N96jqQfRCU2bRJjXwJvbF69e+py46ErOYmSQazJkAN9RSMd5tt/NdGuw5enC1edJCLE8zRq6AXS/McE/KoKCcBE5tiXijsYS2v15M+c6hCK3dcBWgECp5hwmXorfKROv3ZI0oVb2zBzzzjVT99k6uhmiegN93NVUEFWiUoH2gPw=="
+}
