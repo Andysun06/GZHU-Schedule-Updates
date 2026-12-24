@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.4.0",
+  "versionCode": 117,
+  "artifact": "pending.apk",
+  "url": "https://github.com/Andysun06/GZHU-Schedule-Updates/releases/download/v2.4.0/GZHU-Schedule-v2.4.0.apk",
+  "sha256": "84821d3e8a6cfe22c32f70042f7556dc37b40279756900e54e781195436dc606",
+  "size": 2318593,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-24T13:59:42.527Z",
+  "notes": "## 选课规划\n\n- 四色进度条区分**已修、正在修、未来会修、需自选**，列出各类还需自选的学分。学校统一安排的校园跑计入未来会修。\n- 课程明细按模块折叠，可搜索和筛选。学分入口可在「其他功能」中关闭。\n\n## 课表与考试\n\n- 对齐日期、节次和课卡，高亮当前课程，改善壁纸下的文字对比度。课表背景移至「外观」。\n- 考试倒计时显示到小时和分钟，考试结束后自动隐藏。\n\n## 自动更新\n\n- 开启后自动下载并校验，准备好再提示安装。更新说明支持 Markdown，历史版本默认折叠。",
+  "signature": "EQTxyC+zwQl367acm7A+YKky/4lIXSzjVBsxdyHy4a4yGtCM8Yjz+z4cqWuh6cMJnG+1TYmVnIVf2RIi9sHVJpBNdVB/QeUVIf6staila0N/JDWJv6wLjsI6HF7BRZyuAbX6/9OxJi4jX4wCO7Xuuz+DJiUM2KEhgZoeBC79//qXqZpcNxiZS8BBqH8EaTdZPIJE0d0+b8Bz0uJjfNqWi9hB6UhGZHdP0+LbRFBpB3RB9AQKIGwqI5g7EjgTy7YeBHldMHEAMCaRN1LU5A+GfdE0ZeRNIBzJPjRMU16sALCRo3tRypmZaePMupgt385/70XkNCWU2ufFrOIu2oZEZw=="
+}
