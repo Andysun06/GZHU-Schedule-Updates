@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.4.2",
+  "versionCode": 119,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.4.2/GZHU-Schedule-v2.4.2.apk",
+  "sha256": "c430d300009a524852ecf56171709529c982622246cfc7dc7a64ddd591931ee4",
+  "size": 2323991,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-24T17:06:31.225Z",
+  "notes": "- 课程、考试和图书馆预约只在重叠时段并排，前后恢复整列宽度，内外圆角对齐。\n- 点课表右下角的感叹号查看课程变动。收起可保留未读提醒，点「我知道了」确认已读。",
+  "signature": "sthNXGQ8jgFaVMIKDzBKlXKd0Ef7/t8THQ8NTnNQcsIpavTsYbr7iHrTX5QpnKqFfML+uhFkBUuWE8O9TUopR5daefqWTVHx0SLHMb19j5gSy4XeQ+1wmEZ8OYL3kp2208lITbvxo27S24BBVSFD807lrGadEJcxDa4erMsCleoLUXrPY9Tgm2tN6q4WiyjRSMNdYCX0oIBIbOjfg376m3eF7FkxPUgv22HOlUp1jSx18guGaodm/vUOkDPG6K6aA2zY2fPD1P2Tm9WA5DUDk+5TpoBf8RnrqXI69ArzZzWnCGltQPNSz6KdBguceqHcybOM0cmYbWhUzgrTDOn29g=="
+}
