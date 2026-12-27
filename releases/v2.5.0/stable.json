@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.0",
+  "versionCode": 120,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.0/GZHU-Schedule-v2.5.0.apk",
+  "sha256": "0104417031ff0bf0a479fee4a1064f30f7678f96f51688c5d945e39525d54e05",
+  "size": 2330003,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-27T10:05:33.115Z",
+  "notes": "- 课表和日程可随时切换。日程按全天 24 小时显示，支持单次、每天、工作日、每周、隔周和每月重复。\r\n- 壁纸可拖动、缩放和预览，优化暗图下的文字对比度、课卡和桌面组件圆角。\r\n- 后台按课程和提醒时间安排唤醒，减少空闲时的刷新。学分进度从课表顶部进入。",
+  "signature": "P8xJQLyW7YHT49yQ5vRyo5qcp7h1xeksGuDAUeK+RAqtM7BsrnPzkDLvk0GDa0xWBH32bY5JPCNyzWnm26AGDTJvSDBVKeM2GUzAG3H4NICf/RH1I3UTUujRg5HFmNEoL3gQGewdgK86aS2fIN4/8EcwM2u/Hk9rHihX1Q0RPmp1QFz5Kez4KRoLld0ICwQnf+YlQ+DrEiueY0GHOuwgBsqInyehHykIPdf0vM051zDUC5Yu/Q66MvkODRzpAY6ctJGxi83uJGrYGZquYyX796W03A0n7i5yObNYwAukKuq5xuFoI+BMkMnsK4YYDwv6jyjQ8HrSJDTFwmWlkLcD7Q=="
+}
