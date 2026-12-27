@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.2",
+  "versionCode": 122,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.2/GZHU-Schedule-v2.5.2.apk",
+  "sha256": "601420909dbb1082261ce9f464162510370bdda660746907b09201b7c176c9c6",
+  "size": 2331449,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-27T11:34:17.393Z",
+  "notes": "- 统一设置、日程和学分的下拉选择面板，采用小圆角和明暗配色。\r\n- 修复当前时间线被卡片遮挡的问题，去掉圆点黑边。\r\n- 缩小课表与设置页顶部留白，安卓三键导航栏跟随深色模式。",
+  "signature": "f+1tA5yq9SYBFYJVt+zdgHU7dJtQkUJx19KhqEkAeSKqpnMs2dXuMivej+qhxizbOrzcHABhesNwsLH18W3jlP0gydd6gaXeMr3hyGZMAEd0WumHzB9UFiAww96gFWmvkfGVjpgwfklB3BhUkqfaW1HgZHjuFpaeVhr3ld/YaP2giEWocrz7hlPzQqg+2hnoJoqV24DrmoyxhrffDtzDgFEua2OOM4XmlrqO0bpONbFv87hAoiDJV3h0nN0k+ttIMzqBBYzyRE0LePI6PPgHlZTBmthNJhtFiYFHKyaunURxhzPlSPgURSH7Z2gwQFsyHybPcUYPMG1wIU1mCAFUqw=="
+}
