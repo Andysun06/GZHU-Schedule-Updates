@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.1",
+  "versionCode": 121,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.1/GZHU-Schedule-v2.5.1.apk",
+  "sha256": "840d09bffb1a0242b1f1e7e1d55ca953d14a60b16940de2c7d5f4db4396f8603",
+  "size": 2330816,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-27T11:19:51.926Z",
+  "notes": "- 在「设置 → 课表 → 显示模式」切换课表和日程（Beta），首页腾出更多空间。\r\n- 壁纸编辑完整显示上下边缘，使用小圆角工具栏，可随时切换课表预览。\r\n- 日程表单独立滚动，关闭和保存按钮固定可见。优化多个页面与系统状态栏的间距。",
+  "signature": "migqh9AJ6mjVwJf5j1MbU59I2PHoeUiJmldmkXr971beo2g461qaZnBlcg/IYT/VtpXKJTzcQ9c+BO236oZjZC8EN9f16iTO6n0kUxppaD676MKXx3wPVvUmAcPWbTdP70s+aq77TZrWBXUyW561qEgnGqiJbRy8FwpFawMMFxMDcvvQWxezANYxnZYrb5J+gesMsIXJjeFHtQMQRnLzzFO1sdpQgOoiauY45DU65bZoSupKy5/pXQhRMzJbtNNtEjL8hW0B9rBypJAQhCK/3hIj3E4/+E/BZ+wWUMavNGo105LH1xhTPE1j0eSG739B4mttbW9A3FkKV7IRl6YYdQ=="
+}
