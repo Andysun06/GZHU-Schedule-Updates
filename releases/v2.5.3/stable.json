@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.3",
+  "versionCode": 123,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.3/GZHU-Schedule-v2.5.3.apk",
+  "sha256": "31e924d547432b9be5e22b856064cc95f343b1169792073a7d2bac92e8882a54",
+  "size": 2332043,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-27T14:27:14.151Z",
+  "notes": "- 常规维护更新。",
+  "signature": "oPwGIW2/cNxo7Is3UvdiedSSjyLW+nBWJkqzx0qaQ1ZbWbfQyD1v8f2lnub3vv/1ZOoEEKgciimCZtETL7f948f9zf3m2m/yLDl4d5gR27WTolt4VHjYMC0J0du0hdRqC3rDz891VJasqrwif2FWp8/0Jn6aN+0PSuQ0EUy9naIlgGH6r6fHSqWTBLdRUSFA/rLnPUfbRRxjT1gciaSnx3WyRKFmd+7IaGt1iOsfUmrgNiqGac80IEN4FOGdG2B/8VjKi5UMFpoC2s/K51ReSTO3suGC7PjCMuxR9FPzjQ3b4y0Ju32wBPcaJV1P1XxxErdYnEbe79S45JEpQzGsjw=="
+}
