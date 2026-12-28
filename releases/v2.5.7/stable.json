@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.7",
+  "versionCode": 127,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.7/GZHU-Schedule-v2.5.7.apk",
+  "sha256": "f1147b4a97073efacebcb0951bdbcdfe260de07ca4b7644b9d1a0db733cd4aec",
+  "size": 2341655,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T08:53:20.839Z",
+  "notes": "- 修复问题反馈中键盘遮挡联系方式和问题描述输入框的问题。",
+  "signature": "fGqaGonGrs4pQ7IuUhITYzBx+nMtBJN5Rii2kZcNCkhguBuHe0o0w4akvEc7PDv09N8qYF4asbyHqg9xlRNEHsS16lh5/yj5fxnrlAy73n79JGwRkGSyiv/y3Bb3fQQb4DZ3g+k5ryi7RkJa0/I+TZZhsPz2i4QQykJRricDVvedIAPjg/vUT9O9FS1whRXvmta/O19MsI9FkLUqURFMF/RCwew/fVYwfH6ePABpU3P1cZnQNvauvxtMp/Gbq7yN9NAnVoAiMSlg8kLrTkH6STvVZodixivaXZROSrjCltOZHLgD6EWS5vR+mF9UaAAUsO3askJPX19VKJGpI9nVpg=="
+}
