@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.6.3",
+  "versionCode": 133,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.6.3/GZHU-Schedule-v2.6.3.apk",
+  "sha256": "55544e099e323d87983344383c879b7484a213e17b4e10fbb235f459c8d2fba3",
+  "size": 2347249,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T13:50:33.660Z",
+  "notes": "优化启动速度，弱网或断网时可直接查看本机缓存的课表。",
+  "signature": "bXjqjBuG1DOmye9tcIVls51I1Ss3gPPyy26K9RtOF5MlCFhkE+tZQKrBxQSd0GnJUcNjXnAJuzJVJM24kblJtdrVtnHnxHYrOqEF8KrhXQN1VDQeX/BSPZDs/cvMWmTR+MGvCw9+aeoFI3l0+Y1tYDsee3mUlJClwwslnyiAKmzt59BjAL+NdXrkDZyRYCJ3Ce+N8OTnX8G6vFzB8fRvtdNaytEiQsynTKK2PjvBlKlY1svQUbpgUCKwCvVxlE+z5ApDOpzCrDR/E5CCJssZrzde15MSLh8TkZNk0EgSTuHlsBnIbItWXQEbIViRRs5tJ+ydrTPCt4RLQTYKYXOlfA=="
+}
