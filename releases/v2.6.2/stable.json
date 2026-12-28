@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.6.2",
+  "versionCode": 131,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.6.2/GZHU-Schedule-v2.6.2.apk",
+  "sha256": "e4c999c57968aaf3256a08eb058eb307a6e92fe3ca2387b8deb2cb19c2c1e76a",
+  "size": 2346718,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": true,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T13:02:58.821Z",
+  "notes": "完善信息加密机制。本次为强制安全更新，请更新后继续使用。",
+  "signature": "qRBFL0pa/BSJwUVgRyBZhS7KZkBv4q+KegcGQwqQHIxHWx/tVqCE/yMo5IZ9H9WIjL3SRXAYyb91WRuyqInW7Xw/YdjMPhnEbu+7BeoiIRKoszlrfEcLqGDG7YRXMP+eGLqcWQIz/vQr0epIN+s6TBkcuN47kW5brQTOUZeFodgoFCJkP1d8jr2puaxeipua6Wi8KGAPnsJJanoyp/tdRUuaGGYbbSW+i75efKKdzEdfvIcnaxqDwAujx+hLViuKO1vRE/MJNUMKR0EoWRo1bmU/kQpiZVycP4ElUR7tetTvOzcERTOGYbktURTo45i11KpE5MXL3IWj2eLGvho2vQ=="
+}
