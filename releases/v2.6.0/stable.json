@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.6.0",
+  "versionCode": 129,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.6.0/GZHU-Schedule-v2.6.0.apk",
+  "sha256": "de9ff5795668ecad06b0b97f82087f94e12756baead6dc244f3a55bc79ea3c5f",
+  "size": 2345706,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T12:12:14.240Z",
+  "notes": "- 问题反馈新增历史记录，可查看本机从本版起提交的反馈、图片、处理进度和开发者回复。\n- 学分规划支持手动选择培养方向，修复方向课和跨模块课程同时修读时漏算学分的问题。",
+  "signature": "Yfhmd4REwiiij3wljr6Wpfj6zJKUzenRfgnDb0E2paOMYvStIkSnhNSPPdgKAuV1QkFH4RbS2J4LkZqWhonoQWj5CyYheKBE5zUlaCzXgpo9sHYvu2cU2CYqfqvN7hu1GpmnFdlY3POHsk2TaQROrW8luvHZlRz6JwG28slNRPTD+qgSFpU3B7hBkC2hxArPaDA414wzYUZ9iumbQBniB9Ib47RBBFYvyQK6U1oXguDng5mI7J1i74dThA7rcD0JgjjGBMRRQWfLm8Rup6hAkFTlSE05ldOBIndWK8fHnZuOBI6qKW5FxWPwZP408G+ZOUe+nNHY/0sRshG8XE+Esg=="
+}
