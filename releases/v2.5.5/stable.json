@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.5",
+  "versionCode": 125,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.5/GZHU-Schedule-v2.5.5.apk",
+  "sha256": "22c3824ac743f62904271f13787b9ee538c2f2f299ffa0b1ec4367f726bfcb96",
+  "size": 2338529,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T08:10:13.398Z",
+  "notes": "- 设置页新增「问题反馈」，支持添加图片和选填联系方式。\n- 提交前可预览反馈，查看或取消附带近三天的诊断日志。",
+  "signature": "QaLTDimihs5/Xy92JGQCULF/fZMoULeHxW0emVms8RChQ3eyhDaKv4DCMYMcLOGbUQFSrfZjNEu/lUeE/gptf25Sb35oVF7vS5rEAWf8LgKcRXKoijJv1lwcFmshr3/XjDkkdEtvFiLfL/xoEDQqFdQYMX2sfD794RDcenvzx/2hqIl9iaf7wKXINXJadrkj3CVvm5/iqXLRQlWvRHTkSWovYItDhx7XdHGlF9DVkpzqqaHRV0wfg845s/O3FGDgg92q5GHzwbqQmQ1QRb3r5LsepmjYy6fMggOpYF0zzLDo7XpfdPBS28A2cXgBS/ToGhEUmBql13VqNskxNoo4Vw=="
+}
