@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.4",
+  "versionCode": 124,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.4/GZHU-Schedule-v2.5.4.apk",
+  "sha256": "e88cca12e00f062e0318c00e4a53157e270e80e06ba24c7b3f9a129053b284a7",
+  "size": 2334198,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T07:10:27.186Z",
+  "notes": "- 学期可连续翻选，确认后再切换。各学期分别记住开学日期，往年课表直接定位到首个有课周。\n- 修复成绩查询快速切换学期后一直加载或显示错学期的问题。\n- 常驻通知整合课程、考试和图书馆预约，考前一小时优先显示考试，展开可看其他安排。",
+  "signature": "f28tNuVO/LzCiCBMqD6YiiSrHNMyLfpPcGih7etzUjlpCdQvOtNNmeSDkeRH4/WfwLyAdRzoKjAgVeor3FpY8W5cliI7V6KtTOoiUZGKV+rqxXiK5QMFLV96ndHu/M2F5+guwwVMxtoMjmYN6dOWyp67qMN1W5vGsnuXu1zKLmzMfSmvu2jJWawA1QxMHa0syKck7BeRCjXQpywtEdWXwp8ajzQpCY9ch5KOhvA9mf5TvMDP4cg9c2/XIKobcHhsVuZbuI4K6ZgDZoSLNwO0xMy2ghyrPSK2jspilUAcQyNUgZu+l9+FgVhAFZIWikoVMImzCyL8mHkEwWfJqMMSNg=="
+}
