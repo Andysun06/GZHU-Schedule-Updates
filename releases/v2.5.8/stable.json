@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.8",
+  "versionCode": 128,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.8/GZHU-Schedule-v2.5.8.apk",
+  "sha256": "5c54ed3861b90c21463845d6b72eac1b578cf2ee44342e21ea883e0c4b3d6c21",
+  "size": 2342887,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T09:20:20.491Z",
+  "notes": "- 学分规划按行政班区分普通班和创新班，未分班默认按普通班计算，避免重复计入待选学分。",
+  "signature": "Sja0iupUGFncpkSwwhkc7mfunddKZzPPQ5z9/3XVeA78nMwMIbxvpG54YFr+HXodzzYorbSBgbrnxjMvqPv0cSOO25Jm4ZqgBSJg1z9ObHMWyUDGYbejFFSE9Ei27+4Bj1ihl4gx3ndsOOkCf+WQjaFbcB1cSU4tlhMWK75Xf3tpjrkUeafLy4osXydDOpp0lsPZjC3kwY9t/46AT9KtNb1kVdj77xbff+oCKY2f2qO/1HnG6ykDf0dNZ/Kc2H76iVKEvG8sLKxLPsSF/PtRaN/X/MAMF6Dy2YpJG0PbdEWyok/y6V7xk6FIu3r/0K8zMQJpAKQmn6is18zcPbH0sw=="
+}
