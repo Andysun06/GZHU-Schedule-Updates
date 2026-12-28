@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.5.6",
+  "versionCode": 126,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.5.6/GZHU-Schedule-v2.5.6.apk",
+  "sha256": "c4bf249b43328348633ce26064d73ffe1401bc03ac3db8fa967444c6d1306737",
+  "size": 2341045,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T08:37:40.221Z",
+  "notes": "- 修复断网重连和切换账号时，账号状态未及时生效的问题。\n- 问题反馈的诊断日志增加运行环境、同步耗时、缓存和错误分类。",
+  "signature": "lSHZYRhESjg0TSqRgPR0EZKWa7cCbzK8pDFc5rOj81hJzP2cXNCUkuAyqpqKoryjrQn9X6kVc+kHPblqVW4oePIwOfdXYD5OkJAlO3BfdmjCg4Ho0roPFYem2plROlmylYWeJJ1nR1ZNga2HbxQb0H03tDzIL8Dr2hBiTFYnIQSKn9s+ygidbmXXD//Ek0hfG56mByY3KJ8Q+oemCWTQphcUhYe2ISAmccIC9iIn+AGtLJM7MegCzpaAavqA90i7iiku5Mvmh+yur9FAKbQ10JRWBRFcZx+7QH/Qq2+mB8x9YZ/VMuKw8ATjZ7c3lwFnUxY+LDPvSBKfl1FinyU6iA=="
+}
