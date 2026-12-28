@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.6.1",
+  "versionCode": 130,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.6.1/GZHU-Schedule-v2.6.1.apk",
+  "sha256": "a3b3b9e9fc071b0df67147cab96c5e37a6357059aa2dd6d5366a5fd0da4b7a08",
+  "size": 2346285,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-28T12:40:03.106Z",
+  "notes": "### 课表背景\n\n- 修复部分旧壁纸升级后被放大、左右画面被裁剪的问题。\n- 新增铺满屏幕、适应宽度和完整显示，支持缩小至 0.5 倍，空白边缘使用同图模糊填充。\n- 每套壁纸单独保存构图，编辑预览与课表显示一致。\n\n### 问题反馈\n\n反馈服务已升级，请更新至本版后提交问题或查看反馈历史。",
+  "signature": "Giq7w9gvgKXws45qz76BoHuT3SUEEcHK77kCtnPOrBM23/OVNHOgvyb17cUClX7DCL32XuEiVL0wFoarVahW7Jo2YMjGsUMQ3QkSxhD6oNu2PophX3279PPf3gfDLOUxE2cC6iUUCib/7+nHD39ptzZCW6OSpKvtVVTAbWOaKq0Lw5ARDByyROAffPt+8pXmuTQojbhn9aGXMWgc0uHT+cNh5bIO3GUc6kqgDz39rBpKJnxisi6+hcG4eJ2s96aF1eVE8e5GllULy2OJJEfMgWz0DJJ7fOi+QKtQmOw8RIRx4Mis5SxWdMp837o9hi5Gr98ueLHBECYFXx6ndGliNw=="
+}
