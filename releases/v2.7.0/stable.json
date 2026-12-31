@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "version": "2.7.0",
+  "versionCode": 140,
+  "artifact": "pending.apk",
+  "url": "https://gzhu-schedule.pages.dev/dl/v2.7.0/GZHU-Schedule-v2.7.0.apk",
+  "sha256": "dcd0ec1c4e33d3790a68a390811a3bca39622c23acfe66de5984b70d6c8a7643",
+  "size": 1167511,
+  "certificate": "3c10163c196653e4fa2a1117d31ac5fca9f5271b3988de34a5333cb3d08385aa",
+  "minVersionCode": 0,
+  "force": false,
+  "prerelease": false,
+  "publishedAt": "2026-12-31T05:56:51.018Z",
+  "notes": "- 图书馆、成绩、学分和 AI 助手改为按需安装。在设置中点击下载图标即可安装，检查更新时会同步检查已安装组件。\n- 左右滑动可跨学期查看课表，点击周次可直接选择学期。\n- 优化日历导入、桌面卡片、学习免打扰和反馈图片上传。",
+  "signature": "r1sgfY3VIbNKxjjb1hdZP1BwHHPJHOktHjLNR4I+Qm0grDxIeD0j08wsZeiFw5zh2mNq7J70UGcrRvYhq4gHPBLgQRjWf4t6vsIpqbO8sFq95NWcCA875fxmcyMSOpt/XCOoNZAq8Sfi+tj2yTPst7BFvV6ypTnu3Si7ezdyXa9bpxaeukOqOlprozOi8RDcYSDlizS+U0tooV/8/kmneA8RUr9eNIyL8FvuSf5JhDLF1N/WWRgS3hHxFeF9oK//jBwu3ps4XljJQwmh8ui9c+4ROue6XLpMV0nSvWEl3fvDXaVrRQoV9lrKe8bLeSmvBdfdymqktpJfrywHxnmVJQ=="
+}
